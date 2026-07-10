@@ -1,14 +1,16 @@
+import { terminalRunner } from "@/lib/terminalRunner";
+
 export class TerminalService {
   async startTerminal(_sessionId: string): Promise<void> {
-    throw new Error("TODO");
+    terminalRunner.start(_sessionId)
   }
 
   async sendCommand(_sessionId: string, _command: string): Promise<void> {
-    throw new Error("TODO");
+    terminalRunner.send(_sessionId,_command)
   }
 
   async stopTerminal(_sessionId: string): Promise<void> {
-    throw new Error("TODO");
+    terminalRunner.stop(_sessionId)
   }
 }
 

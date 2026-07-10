@@ -9,7 +9,7 @@ export interface Message {
 export interface MessageRecord {
   id: string;
   sessionId: string;
-  type: "input" | "output";
+  role: "USER" | "SYSTEM";
   content: string;
   createdAt: Date;
 }
