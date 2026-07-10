@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "WebFetch(domain:brindle-goal-102.notion.site)",
-      "Bash(bun run *)"
-    ]
-  }
-}
